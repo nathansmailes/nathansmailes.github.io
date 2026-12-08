@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.maewmaps.app",
       "sha256_cert_fingerprints": [
-        "A6:41:6A:C2:6B:70:7A:00:9C:E2:54:47:5E:D8:96:08:FA:CB:38:7A:37:87:30:FB:24:45:7D:88:FA:CE:8A:0B"
+        "A6:41:6A:C2:6B:70:7A:00:9C:E2:54:47:5E:D8:96:08:FA:CB:38:7A:37:87:30:FB:24:45:7D:88:FA:CE:8A:0B",
+        "53:00:D7:1F:7A:24:7E:AF:F4:3E:BF:F3:3A:71:B9:1B:67:9D:8D:D1:53:13:6D:0B:70:8C:62:B5:52:30:0E:26"
       ]
     }
   }
